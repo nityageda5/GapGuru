@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GapGuru | Learn Smarter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="#" class="brand">Gap<span>Guru</span></a>
+    <div class="top-tag">AI POWERED LEARNING</div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="hero-text">
+        <span class="eyebrow">YOUR PERSONAL AI STUDY PARTNER</span>
+        <h1>Learn smarter.<br><span>Grow faster.</span></h1>
+        <p>Understand concepts, solve doubts and discover your learning gaps — all in one place.</p>
+      </div>
+      <div class="hero-icon">✦</div>
+    </section>
+
+    <section class="welcome">
+      <div>
+        <h2>Welcome to GapGuru 👋</h2>
+        <p>Your learning journey starts here.</p>
+      </div>
+      <span class="status">● Ready to learn</span>
+    </section>
+
+    <section class="workspace">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">LEARNING WORKSPACE</span>
+          <h2>What would you like to do?</h2>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab(event,'notes-tab')">
+          <span>✎</span> AI Notes
+        </button>
+        <button class="tab-btn" onclick="switchTab(event,'doubt-tab')">
+          <span>✧</span> Ask Doubt
+        </button>
+        <button class="tab-btn" onclick="switchTab(event,'quiz-tab')">
+          <span>▣</span> Take Quiz
+        </button>
+        <button class="tab-btn" onclick="switchTab(event,'progress-tab')">
+          <span>↗</span> Progress
+        </button>
+      </div>
+
+      <div id="notes-tab" class="tab-content active">
+        <div class="feature-label">01 / UNDERSTAND</div>
+        <h2>Generate AI Notes</h2>
+        <p class="description">Turn any difficult topic into simple, easy-to-understand study notes.</p>
+
+        <label for="topic-input">Enter your topic</label>
+        <input id="topic-input" type="text" placeholder="e.g. Python loops, Newton's laws...">
+
+        <label for="language-select">Choose language</label>
+        <select id="language-select">
+          <option value="English">English</option>
+          <option value="Hinglish">Hinglish</option>
+          <option value="Hindi">Hindi</option>
+        </select>
+
+        <button id="get-notes-btn" class="primary-btn">Generate Notes →</button>
+        <button id="clear-notes-btn" type="button">Clear</button>
+        <div id="notes-output" class="output"></div>
+      </div>
+
+      <div id="doubt-tab" class="tab-content">
+        <div class="feature-label">02 / CLARIFY</div>
+        <h2>Ask Your Doubt</h2>
+        <p class="description">No doubt is too small. Ask anything and get a simple explanation.</p>
+
+        <label for="doubt-question">Your question</label>
+        <textarea id="doubt-question" placeholder="Type your question here..."></textarea>
+
+        <label for="doubt-language">Answer language</label>
+        <select id="doubt-language">
+          <option value="English">English</option>
+          <option value="Hinglish">Hinglish</option>
+          <option value="Hindi">Hindi</option>
+        </select>
+
+        <button id="doubt-btn" class="primary-btn">Ask AI →</button>
+        <button id="doubt-clear-btn" type="button">Clear</button>
+        <div id="doubt-output" class="output"></div>
+      </div>
+
+      <div id="quiz-tab" class="tab-content">
+        <div class="feature-label">03 / PRACTICE</div>
+        <h2>Test Your Knowledge</h2>
+        <p class="description">Challenge yourself with an AI-generated multiple-choice quiz.</p>
+
+        
+<label for="quiz-topic-input">Enter quiz topic</label>
+<input
+  id="quiz-topic-input"
+  type="text"
+  placeholder="e.g. Python loops, DBMS, Newton's laws..."
+>
+        <label for="difficulty-select">Select difficulty</label>
+        <select id="difficulty-select">
+          <option value="Easy">Easy</option>
+          <option value="Moderate">Moderate</option>
+          <option value="Hard">Hard</option>
+        </select>
+
+        <button id="start-quiz-btn" class="primary-btn">Start Quiz →</button>
+        <div id="quiz-area" class="output"></div>
+      </div>
+
+      <div id="progress-tab" class="tab-content">
+        <div class="feature-label">04 / IMPROVE</div>
+        <h2>Your Learning Progress</h2>
+        <p class="description">Track your quiz attempts and see how your learning improves.</p>
+        <div id="progress-content" class="progress-content">
+          Your progress will appear here after your first quiz.
+        </div>
+      </div>
+
+    </section>
+
+    <footer>
+      <p>Made for curious minds. Powered by AI. ✦</p>
+      <small>GapGuru © 2026</small>
+    </footer>
+
+  </main>
+
+  <script src="doubt-ui.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
