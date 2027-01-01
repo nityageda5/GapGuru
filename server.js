@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const { handleDoubt } = require('./doubt');
 
-const PORT = 3002;
+const PORT = process.env.PORT || 3002;
 
 const envPath = path.join(__dirname, '.env');
 if (fs.existsSync(envPath)) {
